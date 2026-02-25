@@ -1,0 +1,62 @@
+{
+  "model": "claude-opus-4-6",
+  "availableModels": [
+    "claude-opus-4-6",
+    "sonnet",
+    "haiku"
+  ],
+  "projectName": "Derna DX Frontend",
+  "projectDescription": "Next.js 15 frontend with TypeScript and Tailwind CSS 4",
+  "preferences": {
+    "autoCommit": false,
+    "verbose": false
+  },
+  "context": {
+    "includeFiles": [
+      "CLAUDE.md",
+      "package.json",
+      "tsconfig.json",
+      "next.config.ts",
+      "postcss.config.mjs",
+      "app/styles/global.css",
+      "app/layout.tsx"
+    ],
+    "excludePatterns": [
+      "node_modules/**",
+      ".next/**",
+      "dist/**",
+      "build/**",
+      "*.log",
+      ".env*",
+      ".DS_Store"
+    ]
+  },
+  "codeStyle": {
+    "language": "typescript",
+    "framework": "nextjs",
+    "formatting": {
+      "indentation": "spaces",
+      "indentSize": 2,
+      "quotes": "single",
+      "semicolons": true
+    },
+    "conventions": {
+      "componentNaming": "PascalCase",
+      "fileNaming": "PascalCase",
+      "variableNaming": "camelCase",
+      "constantNaming": "SCREAMING_SNAKE_CASE"
+    }
+  },
+  "development": {
+    "linting": true,
+    "typeChecking": true,
+    "testRunner": "none",
+    "packageManager": "npm"
+  },
+  "architecture": {
+    "pattern": "modular-feature-sliced-lite",
+    "stateManagement": "zustand",
+    "styling": "tailwindcss",
+    "internationalization": "not-configured"
+  }
+}
